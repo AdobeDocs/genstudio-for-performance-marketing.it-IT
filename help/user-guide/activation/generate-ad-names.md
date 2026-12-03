@@ -2,9 +2,9 @@
 title: Genera nomi annunci
 description: Scopri come configurare modelli di denominazione, generare nomi di annunci coerenti e rivedere o personalizzare i nomi prima di inviare annunci alle piattaforme di attivazione supportate.
 role: User
-source-git-commit: 888a9509ed1c3705f67fbf541b38a49b7890ac7d
+source-git-commit: ebcabe360365478cdfcd52497049c2678c531810
 workflow-type: tm+mt
-source-wordcount: '1746'
+source-wordcount: '1872'
 ht-degree: 1%
 ---
 
@@ -36,11 +36,15 @@ Crea un modello dal file delle convenzioni di denominazione esistente, quindi co
 
 1. Apri il progetto in cui desideri utilizzare il modello.
 1. Vai a **[!UICONTROL Altro]** > **[!UICONTROL Impostazioni]**.
-1. Seleziona **[!UICONTROL Configura]** accanto a **[!UICONTROL Modello nome annuncio]**.
+1. **[!UICONTROL Configurazione]** di Select accanto a **[!UICONTROL Modello di nome annuncio]**.
 
    Se i modelli esistono già, apri **[!UICONTROL Modello nome annuncio]**, quindi seleziona **[!UICONTROL Crea modello]**.
 
-1. Selezionare **[!UICONTROL Seleziona file]** nella finestra di dialogo **[!UICONTROL Carica file]**.
+   In Impostazioni, **[!UICONTROL Configurazione]** viene visualizzato accanto a **[!UICONTROL Modello nome annuncio]**:
+
+   ![Area del modello di nome annuncio in Impostazioni con pulsante Configura.](images/ad-naming-01-settings.png)
+
+1. File Select **[!UICONTROL Select]** nella finestra di dialogo **[!UICONTROL Carica file]**.
 1. Scegliere il file di Excel.
 
    In alternativa, trascina il file nell’area di caricamento. Durante l&#39;analisi del foglio di calcolo **[!UICONTROL in corso...]**, i campi e i valori sono mappati al modello. Attendere alcuni minuti per il completamento dell&#39;analisi.
@@ -48,6 +52,10 @@ Crea un modello dal file delle convenzioni di denominazione esistente, quindi co
 1. Rivedi i campi, i valori consentiti e **[!UICONTROL Anteprima nome annuncio]**.
 
    L’anteprima utilizza valori di esempio, non i dettagli di un annuncio specifico.
+
+   L’editor mostra l’anteprima, il separatore, i campi ordinati, le regole e il selettore di piattaforma del modello estratto:
+
+   ![Editor modelli di denominazione con anteprima del nome dell&#39;annuncio, separatore di sottolineatura, 12 campi ordinati, regole di modello, piattaforme preferite e controlli Salva e Annulla.](images/ad-naming-04-template-editor.png)
 
 1. Seleziona **[!UICONTROL Salva]**.
 
@@ -81,7 +89,9 @@ Modifica un modello salvato per modificarne il nome, i campi, il separatore o le
 
    Per il campo a testo libero `creativeVersion`, immettere questa regola di esempio: `Use the experience name as a starting value, with spaces removed.`
 
-1. Seleziona **[!UICONTROL Salva]** nella finestra di dialogo del campo.
+   ![Modifica una finestra di dialogo di campo con Tipo impostato su Testo libero, Nome impostato su creativeVersion, la regola di esempio per utilizzare il nome dell&#39;esperienza con gli spazi rimossi e un pulsante Salva.](images/ad-naming-06-free-text-field.png)
+
+1. Select **[!UICONTROL Salva]** nella finestra di dialogo del campo.
 
    Ripeti la revisione del campo per tutti gli altri campi che richiedono modifiche.
 
@@ -89,7 +99,7 @@ Modifica un modello salvato per modificarne il nome, i campi, il separatore o le
 
    Ad esempio, immettere `Remove spaces from Product and Campaign values.`
 
-1. Seleziona **[!UICONTROL Salva]** nella parte superiore della pagina.
+1. Select **[!UICONTROL Salva]** nella parte superiore della pagina.
 
 L’anteprima riflette l’ordine dei campi e il separatore aggiornati. Per verificare le modifiche salvate, riapri il modello.
 
@@ -105,7 +115,7 @@ I System Manager impostano il modello predefinito per ogni piattaforma all&#39;i
 1. Vai a **[!UICONTROL Altro]** > **[!UICONTROL Impostazioni]** > **[!UICONTROL Modello nome annuncio]**.
 1. Apri il menu a tre punti accanto al modello.
 1. Seleziona **[!UICONTROL Modifica]**.
-1. Seleziona una o più piattaforme in **[!UICONTROL Piattaforme preferite]** nella parte inferiore dell&#39;editor.
+1. Select una o più piattaforme in **[!UICONTROL Piattaforme preferite]** nella parte inferiore dell&#39;editor.
 1. Seleziona **[!UICONTROL Salva]**.
 
 Ogni piattaforma ha un modello predefinito per progetto. Puoi assegnare lo stesso modello a diverse piattaforme.
@@ -133,11 +143,15 @@ Quando crei un’attivazione per la prima volta, il nome iniziale di ciascun ann
 1. Aggiungi le tue esperienze a un’attivazione.
 1. Completa la configurazione della piattaforma e tutte le informazioni richieste, tra cui copia, call-to-action (CTA) e l’URL del sito web.
 1. Verifica che le esperienze dispongano dei metadati necessari per la convenzione di denominazione.
-1. Selezionare **[!UICONTROL Genera nome annuncio]** sopra la tabella di attivazione.
+1. Select **[!UICONTROL Genera il nome dell&#39;annuncio]** sopra la tabella di attivazione.
 
    Attendere il completamento della **[!UICONTROL generazione dei nomi di annunci]** prima di rivedere i risultati.
 
 1. Rivedi la colonna **[!UICONTROL Nome annuncio]**.
+
+   L&#39;esempio mostra **[!UICONTROL Genera nome annuncio]**, righe contrassegnate come **[!UICONTROL Pronto per l&#39;attivazione]** e **[!UICONTROL Invia a piattaforme]**. I nomi degli annunci visualizzati vengono troncati.
+
+   ![Tabella di attivazione con quattro annunci immagine Meta contrassegnati come Pronti per attivare e generare i controlli nome annuncio e Invia a piattaforme.](images/ad-naming-11-ready-to-activate.png)
 
 La generazione si applica a tutti gli annunci sulle piattaforme a cui è assegnato un modello, ad eccezione degli annunci con [sostituzioni di nomi personalizzate](#use-a-custom-ad-name). I nomi non vengono generati automaticamente all&#39;apertura della tabella.
 
@@ -153,8 +167,8 @@ Per trovare i nomi che richiedono correzioni, cercare i segnaposto evidenziati e
 
 ![Tabella di attivazione con un&#39;avvertenza per valori mancanti, segnaposto di mercato evidenziati nella colonna Nome annuncio e stati di attenzione necessari.](images/ad-names-missing-values.png)
 
-1. Seleziona la riga dell’annuncio nella tabella di attivazione.
-1. Seleziona **[!UICONTROL Modifica nome annuncio]**.
+1. Select la riga dell’annuncio nella tabella di attivazione.
+1. Select **[!UICONTROL Modifica nome annuncio]**.
 1. Aggiorna i menu a discesa o i campi di testo pertinenti.
 1. Seleziona **[!UICONTROL Salva]**.
 
@@ -166,8 +180,8 @@ Verifica il nome aggiornato in base alla convenzione.
 
 Nomi di annunci identici sulla stessa piattaforma sono contrassegnati come potenziali duplicati.
 
-1. Seleziona uno degli annunci interessati.
-1. Seleziona **[!UICONTROL Modifica nome annuncio]**.
+1. Select uno degli annunci interessati.
+1. Select **[!UICONTROL Modifica nome annuncio]**.
 1. Modificare il nome in modo che i due nomi siano diversi.
 1. Seleziona **[!UICONTROL Salva]**.
 
@@ -177,8 +191,8 @@ L’avviso di potenziale duplicazione si cancella dopo che i nomi sono stati res
 
 Utilizza la modifica in serie per applicare una correzione condivisa mantenendo allo stesso tempo valori diversi tra gli annunci.
 
-1. Seleziona gli annunci utilizzando le relative caselle di controllo di riga.
-1. Seleziona **[!UICONTROL Modifica nome annuncio]** dalla barra degli strumenti di selezione.
+1. Select gli annunci utilizzando le relative caselle di controllo di riga.
+1. Select **[!UICONTROL Modifica il nome dell&#39;annuncio]** dalla barra degli strumenti di selezione.
 1. Modifica solo i campi che richiedono lo stesso valore negli annunci selezionati.
 
    **[!UICONTROL I valori misti]** indicano che gli annunci selezionati hanno attualmente valori diversi per un campo. Lascia questo campo intatto per mantenere il valore di ogni annuncio.
@@ -203,8 +217,8 @@ Ad esempio, se si modifica solo l&#39;utente tipo da `OutdoorBeginners` a `Adven
 
 Invece di modificare singoli campi modello, utilizza una sostituzione per sostituire l’intero nome generato con un nome personalizzato.
 
-1. Seleziona la riga dell’annuncio.
-1. Seleziona **[!UICONTROL Modifica nome annuncio]**.
+1. Select la riga dell’annuncio.
+1. Select **[!UICONTROL Modifica nome annuncio]**.
 1. Attiva **[!UICONTROL Sostituisci nomi annunci]**.
 1. Immetti il nome personalizzato.
 1. Seleziona **[!UICONTROL Salva]**.
@@ -220,7 +234,7 @@ Per tornare alla denominazione basata su modello, effettuare le seguenti operazi
 1. Apri **[!UICONTROL Modifica nome annuncio]** per l&#39;annuncio.
 1. Disattiva **[!UICONTROL Sostituisci nomi annunci]**.
 1. Seleziona **[!UICONTROL Salva]**.
-1. Selezionare **[!UICONTROL Genera nome annuncio]** sopra la tabella di attivazione.
+1. Select **[!UICONTROL Genera il nome dell&#39;annuncio]** sopra la tabella di attivazione.
 
 Questa azione rigenera anche i nomi per altri annunci nella tabella a cui è stato assegnato un modello e a cui non è stata assegnata alcuna sostituzione del nome personalizzato.
 
@@ -228,13 +242,13 @@ Questa azione rigenera anche i nomi per altri annunci nella tabella a cui è sta
 
 Quando si modifica una tabella di attivazione, viene visualizzato un avviso se un modello utilizzato è stato modificato o eliminato.
 
-Se il modello è stato modificato, esaminare il modello aggiornato prima di rigenerare i nomi. Seleziona **[!UICONTROL Genera nome annuncio]** per applicarlo.
+Se il modello è stato modificato, esaminare il modello aggiornato prima di rigenerare i nomi. Select **[!UICONTROL Genera nome annuncio]** per applicarlo.
 
 Se il modello è stato eliminato o è necessario sostituirlo, effettua le seguenti operazioni:
 
 1. Chiedere a un responsabile di sistema di assegnare un modello sostitutivo alla piattaforma interessata nello stesso progetto.
 1. Torna alla tabella di attivazione.
-1. Selezionare **[!UICONTROL Genera nome annuncio]**.
+1. Select **[!UICONTROL Genera nome annuncio]**.
 1. Rivedi i nomi aggiornati.
 
 I nomi con sostituzioni attivate rimangono invariati durante la rigenerazione.
